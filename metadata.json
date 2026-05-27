@@ -1,0 +1,6 @@
+{
+  "name": "Phone Compare",
+  "description": "A feature-rich phone comparison application with comprehensive CPU benchmarks, photo quality metrics, and integrated user reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
